@@ -1,0 +1,4 @@
+interface:
+  display_name: "天宫生成器"
+  short_description: "为中式云上宫阙编写可复制的生图提示词，设计镜头、尺度和光色"
+  default_prompt: "用 $tiangong-generator 写一条云海茶寮的天宫生图提示词，清晨薄雾，横幅。"
