@@ -2,17 +2,36 @@
 
 「天宫生成器」是一项 Codex Skill，用于为中式神话天宫、浮空宫阙和神兽奇观编写生图提示词。它从七组样本中提炼出玄幻设定、超常尺度、景物细节和光色的写法。需要表现人物时，也会按镜头距离安排神态、视线和面部受光。
 
-## 云渊听钟台
+## 场景展示
 
-![云渊听钟台。青铜巨钟悬在浮崖宫殿之间，钟下云海泛开，右侧仙人凭栏望向巨钟。](showcase/cloud-abyss-bell-terrace.png)
+### 星河渡
 
-青铜巨钟悬在两座浮崖之间。钟声推开云海，露出崖底的悬根与飞瀑。钟口下方的重檐门楼衬出巨钟的尺度，晨光照亮钟身纹饰与凭栏仙人的侧脸。
+![星河渡。三艘灯船穿过三拱水门，倒映星光的河水从悬空的边缘落入云海。](showcase/celestial-river-crossing.png)
+
+舟灯映进深蓝的水面，三艘渡船依次穿过水门。河道在浮崖之间凌空展开，河水从悬空的边缘垂入下方云海。
 
 <details>
 <summary>查看实际使用的英文提示词</summary>
 
 ```text
-Create a 16:9, full-bleed cinematic landscape of the Cloud Abyss Bell Terrace, a Chinese celestial palace at sunrise. From a carved stone veranda, look across the gap at a colossal bronze bell suspended in the open central bay of a multi-tiered hall spanning two floating cliffs. The bell is the clear visual center. A tiny three-roof gatehouse below its rim shows the scale. Beneath the open bell mouth, the strike parts the cloud sea into two immense concentric troughs, revealing the undersides of the cliffs, hanging roots, and waterfalls falling through the openings. Jade-glazed eaves and dark timber dougong brackets frame the bell. Morning light catches raised thunder-scroll patterns, traces of blue-green patina, and the tiled roof ridges. At the far right foreground, a single adult immortal in ink-blue Hanfu watches the bell in three-quarter profile, with a small catchlight in her eye and a softly tensed brow. Keep her small in the frame. Let gold sunlight spill across the middle ground while the cloud troughs remain cool silver-blue. Photorealistic bronze, glazed ceramic, wet stone, natural skin texture, and layered aerial perspective. No text, border, or watermark.
+Create a 16:9, full-bleed cinematic wide shot of the Celestial River Crossing, an original Chinese mythological ferry harbor at blue hour. Look diagonally upstream from a carved jade landing. A broad river of deep indigo water, carrying sharp reflections of the night sky, flows unsupported across the gulf between two floating cliffs. Its rippling outer edges spill in thin ribbons into the cloud abyss, visibly separate from the rock. Three small lacquered ferries cross beneath the monumental triple arch of a tiered Chinese water gate, giving the gate and the floating channel a human scale. Dark timber dougong brackets, jade-glazed tiles, bronze mooring rings, wet stone steps, and terraced lantern galleries surround the harbor. At the left edge of the foreground, a ferryman in plum-colored Hanfu turns toward the arriving boats. Cool water light reaches his cheek and the nearer eye, while a small amber lantern catches the edge of his brow. Keep the river and the architecture expansive in the frame. Far downstream, smaller docks and hanging waterfalls fade into silver cloud. The main light is cool starlit water with restrained amber reflections under the eaves. Photorealistic materials, atmospheric depth, no text or watermark.
+```
+
+</details>
+
+### 云渊听钟台全景版
+
+![云渊听钟台全景。晨光照亮跨越浮崖的石桥和青瓦宫殿，左侧钟亭藏在檐影下。](showcase/cloud-abyss-bell-terrace-panorama.png)
+
+晨光沿跨崖石桥铺向主殿。崖上的松根和飞瀑延伸到云海中，铜钟隐在左侧钟亭的檐影里。
+
+<details>
+<summary>查看实际使用的英文提示词</summary>
+
+参考图为[第一版云渊听钟台](showcase/cloud-abyss-bell-terrace.png)。
+
+```text
+Create a new wide 16:9 cinematic landscape of the same Chinese celestial realm shown in the reference. Preserve its sunrise atmosphere, jade-glazed roofs, dark timber dougong brackets, floating cliffs, layered silver-blue clouds, and ink-blue Hanfu. Recompose it from a much more distant, slightly elevated viewpoint. The primary focal point is the vast, multi-tiered celestial palace and the long arc of stone bridges linking two distinct floating cliffs across the central cloud abyss. Show their exposed undercut rock faces, hanging pine roots, and waterfalls cascading into the open layers of cloud. In the far distance, smaller rooflines and floating peaks fade into cool haze. The bronze bell is a small architectural detail tucked inside a secondary pavilion at the left side of the frame, in partial eave shadow, about five percent of the image width. Concentrate the broadest and brightest dawn highlights along the palace roofs, bridge parapets, and falling water. At the lower right, a small foreground section of wet lotus-carved balustrade and one adult immortal in ink-blue Hanfu frame the view. Her three-quarter profile catches a soft reflected light as she looks across the palace complex. Leave generous open space around the islands so the cloud sea and the whole architecture read at a glance. Monumental scale, richly carved wood and stone, natural skin texture, photorealistic cinematic rendering, full-bleed, no title text or watermark.
 ```
 
 </details>
