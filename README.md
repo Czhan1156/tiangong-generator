@@ -4,23 +4,6 @@
 
 ## 场景展示
 
-### 云极天都
-
-![云极天都。城门、广场与主殿沿浮岛中轴抬升，左侧桃林与右侧青晶水庭各有石桥接入，一道瀑布从主殿后的云海逆流而上。](showcase/city-at-the-cloud-zenith-fantasy.png)
-
-长桥将城门、中央广场和最高处的主殿连成一条中轴。左侧桃林的珍珠色水池沿山势逐层下落，右侧青晶水庭泛着冷光。主殿后方，瀑布从云底逆流而上，汇入高处的悬空岩拱。
-
-<details>
-<summary>查看实际使用的英文提示词</summary>
-
-参考图为[云极天都构图稿](showcase/city-at-the-cloud-zenith.png)。
-
-```text
-Create a richly varied 16:9 cinematic fantasy panorama of the City at the Cloud Zenith. Use the reference for the legible city plan and immense scale. Pull back to a distant, slightly oblique aerial view with sky and cloud around the islands. The continuous main route is visible from a vermilion five-bay gate across a long ivory causeway, through the open central court, and up to the jade-roofed summit palace. Keep the court and all bridge landings readable. Give the two side islands distinct landscapes. The left island is an uneven mountain garden of pale pink peach trees, winding gold-roofed pavilions, and terraced pearl-colored pools fed by ordinary falling water. The right island is an indigo and jade water garden, with turquoise bamboo, dark rock needles, and translucent blue crystal ribs rising from a deep pool. Connect each garden to the court by one anchored stone bridge. Beyond the palace, a broad inverted waterfall visibly rises from the cloud abyss in curling blue-white water, spills into a hanging rock arch, and breaks into silver droplets high above the roofline. Far islands recede into violet mist under a faint iridescent aurora. Let pale coral dawn gild the main roofs and left gardens while cool light illuminates the right island and ascending water. Tiny processions and cranes show the immense scale. Photorealistic wet stone, jade glaze, carved timber and water, with luminous effects concentrated on the supernatural features. Full-bleed, no overlay text, borders or watermark.
-```
-
-</details>
-
 ### 云渊听钟台全景版
 
 ![云渊听钟台全景。晨光照亮跨越浮崖的石桥和青瓦宫殿，左侧钟亭藏在檐影下。](showcase/cloud-abyss-bell-terrace-panorama.png)
