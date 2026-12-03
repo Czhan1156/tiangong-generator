@@ -4,17 +4,19 @@
 
 ## 场景展示
 
-### 星河渡
+### 云极天都
 
-![星河渡。三艘灯船穿过三拱水门，倒映星光的河水从悬空的边缘落入云海。](showcase/celestial-river-crossing.png)
+![云极天都。城门、广场与主殿沿浮岛中轴抬升，左侧桃林与右侧青晶水庭各有石桥接入，一道瀑布从主殿后的云海逆流而上。](showcase/city-at-the-cloud-zenith-fantasy.png)
 
-舟灯映进深蓝的水面，三艘渡船依次穿过水门。河道在浮崖之间凌空展开，河水从悬空的边缘垂入下方云海。
+长桥将城门、中央广场和最高处的主殿连成一条中轴。左侧桃林的珍珠色水池沿山势逐层下落，右侧青晶水庭泛着冷光。主殿后方，瀑布从云底逆流而上，汇入高处的悬空岩拱。
 
 <details>
 <summary>查看实际使用的英文提示词</summary>
 
+参考图为[云极天都构图稿](showcase/city-at-the-cloud-zenith.png)。
+
 ```text
-Create a 16:9, full-bleed cinematic wide shot of the Celestial River Crossing, an original Chinese mythological ferry harbor at blue hour. Look diagonally upstream from a carved jade landing. A broad river of deep indigo water, carrying sharp reflections of the night sky, flows unsupported across the gulf between two floating cliffs. Its rippling outer edges spill in thin ribbons into the cloud abyss, visibly separate from the rock. Three small lacquered ferries cross beneath the monumental triple arch of a tiered Chinese water gate, giving the gate and the floating channel a human scale. Dark timber dougong brackets, jade-glazed tiles, bronze mooring rings, wet stone steps, and terraced lantern galleries surround the harbor. At the left edge of the foreground, a ferryman in plum-colored Hanfu turns toward the arriving boats. Cool water light reaches his cheek and the nearer eye, while a small amber lantern catches the edge of his brow. Keep the river and the architecture expansive in the frame. Far downstream, smaller docks and hanging waterfalls fade into silver cloud. The main light is cool starlit water with restrained amber reflections under the eaves. Photorealistic materials, atmospheric depth, no text or watermark.
+Create a richly varied 16:9 cinematic fantasy panorama of the City at the Cloud Zenith. Use the reference for the legible city plan and immense scale. Pull back to a distant, slightly oblique aerial view with sky and cloud around the islands. The continuous main route is visible from a vermilion five-bay gate across a long ivory causeway, through the open central court, and up to the jade-roofed summit palace. Keep the court and all bridge landings readable. Give the two side islands distinct landscapes. The left island is an uneven mountain garden of pale pink peach trees, winding gold-roofed pavilions, and terraced pearl-colored pools fed by ordinary falling water. The right island is an indigo and jade water garden, with turquoise bamboo, dark rock needles, and translucent blue crystal ribs rising from a deep pool. Connect each garden to the court by one anchored stone bridge. Beyond the palace, a broad inverted waterfall visibly rises from the cloud abyss in curling blue-white water, spills into a hanging rock arch, and breaks into silver droplets high above the roofline. Far islands recede into violet mist under a faint iridescent aurora. Let pale coral dawn gild the main roofs and left gardens while cool light illuminates the right island and ascending water. Tiny processions and cranes show the immense scale. Photorealistic wet stone, jade glaze, carved timber and water, with luminous effects concentrated on the supernatural features. Full-bleed, no overlay text, borders or watermark.
 ```
 
 </details>
